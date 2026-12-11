@@ -1,0 +1,112 @@
+
+
+/* Typography */
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 375px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    font-family: 'Source Sans 3', 'Times New Roman', Times, serif;
+}
+
+h1, .poster-name {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+
+p {
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+}
+
+
+/* Layout */
+
+header{
+    width: 100%;
+    display: flex;
+    border-bottom: 1px solid #C6C6C6 ;
+    text-align: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#oldagram-logo{
+    width: 130px;
+    margin: 15px 18px;
+}
+
+.post-divider {
+    background-color: #EDEDED;
+    margin-top: 10px;
+    width: 100%;
+    height: 25px;
+}
+
+/* Post Section */
+
+.post-container{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: start;
+}
+
+.poster-header-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.poster-info-container{
+    padding: 10px 10px 10px 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-avatar, .img-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 45px;
+    margin: 15px 18px;
+}
+
+.post-avatar {
+    margin-right: 1px;
+}
+
+.post-img {
+    width: 100%;
+    height: 375px;
+}
+
+.actions-icon {
+    width: 28px;
+    height: 28px;
+    margin: 15px 5px 5px 8px;
+    transition-property: width height;
+    transition-duration: 0.2s;
+}
+
+.actions-icon:hover {
+    width: 32px;
+    height: 32px;
+    transition-duration: 0.2;
+}
+
+.info {
+    margin-left: 8px;
+}
+
+
